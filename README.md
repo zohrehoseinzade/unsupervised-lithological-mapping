@@ -1,4 +1,4 @@
-# Lithological Mapping: DAE vs. Clustering Algorithms
+# Unsupervised Lithological Mapping
 
 ## 📌 Overview
 Lithological mapping from multispectral images is challenging due to the similar spectral signatures of rock units and limited reference information. This study investigates how features learned by a **Denoising Autoencoder (DAE)** affect the performance of five clustering algorithms for lithological mapping.
